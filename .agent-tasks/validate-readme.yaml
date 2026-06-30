@@ -1,0 +1,7 @@
+name: validate-readme
+schedule: "*/20 * * * *"
+prompt: |
+  The README.md claims this repo has src/, tests/, and docs/ directories
+  and a Makefile with build and test targets. Check if any of those actually
+  exist. For anything that doesn't exist, remove it from the README.
+  Commit your changes with a message explaining what was corrected.
